@@ -4,7 +4,7 @@ import os,sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 import camp as a,feed
 X='target="_blank" rel="noopener"'
-u_asep='https://ascep.muhammadfikryhaykhal.workers.dev/';u_taro='https://taro-cat-rose.vercel.app/';u_kael='https://github.com/mufihal/Kael-The-Gladiator'
+u_asep='https://ascep.muhammadfikryhaykhal.workers.dev/';u_taro='https://taro-cat-rose.vercel.app/';u_kael='https://github.com/mufihal/Kael-The-Gladiator';u_debug='https://debugcase.muhammadfikryhaykhal.workers.dev/'
 def logo(n,alt,fb):
     for e in('png','jpg','svg','webp'):
         if os.path.exists(f'logo/{n}.{e}'):return f'<img src="logo/{n}.{e}" alt="{alt}">'
@@ -55,12 +55,12 @@ h2{font-weight:500;font-size:clamp(32px,3.6vw,50px);line-height:1.1;letter-spaci
 
 .game{position:relative;overflow:hidden;padding:clamp(28px,3.5vw,52px) 24px 170px;text-align:center}
 .sapa{position:relative;padding:clamp(70px,8vw,120px) 24px 0}.sapa .mid{padding-top:0}.sapa .mid p{margin-bottom:0}
-.cards{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:980px;margin:44px auto 0}
+.cards{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;max-width:1180px;margin:44px auto 0}
 .card{background:#1d2022;border-radius:22px;padding:18px 18px 24px;text-align:left;transition:transform .2s}
 .card:hover{transform:translateY(-6px) rotate(-1deg)}
 .pic{display:grid;place-items:center;aspect-ratio:1;border-radius:14px;overflow:hidden;margin-bottom:18px}
 .pic .ava{width:78%}.pic img{width:100%;height:100%;object-fit:contain}.pic img.full{object-fit:cover}
-.v{background:#9945ff}.p{background:#f087ff}.y{background:#ffd512}
+.v{background:#9945ff}.pic.g{background:#14f195}.p{background:#f087ff}.y{background:#ffd512}
 h3{font-weight:700;font-size:21px;line-height:1.25}.card p{color:#c9c1b2;margin-top:4px}
 .cl,.cr{position:absolute;bottom:0;width:clamp(150px,24vw,340px)}.cl{left:0}.cr{right:0}
 /* Kartu profil */
@@ -111,7 +111,7 @@ h1.px{position:relative;z-index:1}
 .cards{perspective:1100px}
 .card{position:relative;transform:rotateX(calc(var(--ry,0)*-9deg)) rotateY(calc(var(--rx,0)*11deg));box-shadow:0 0 0 0 var(--g);transition:transform .25s ease-out,box-shadow .3s}
 .card:hover,.card:focus-visible{transform:translateY(-8px) rotateX(calc(var(--ry,0)*-9deg)) rotateY(calc(var(--rx,0)*11deg));box-shadow:0 18px 60px -16px var(--g)}
-.card:nth-child(1){--g:#9945ff}.card:nth-child(2){--g:#f087ff}.card:nth-child(3){--g:#ffd512}
+.card:nth-child(1){--g:#9945ff}.card:nth-child(2){--g:#f087ff}.card:nth-child(3){--g:#ffd512}.card:nth-child(4){--g:#14f195}
 .pic{position:relative}.pic::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at calc(50% + var(--rx,0)*50%) calc(50% + var(--ry,0)*50%),#fff5,#fff0 55%);opacity:0;transition:opacity .25s}.card:hover .pic::after{opacity:1}
 .card:active{scale:.97}.pills a:active,.blob:active{scale:.95}
 .cl svg,.cr svg{width:100%}
@@ -143,7 +143,7 @@ h1.px{position:relative;z-index:1}
  .cards{grid-template-columns:minmax(0,1fr);max-width:360px;gap:18px}
  .game{padding-inline:20px;padding-bottom:190px}
 }
-@media(min-width:641px) and (max-width:900px){.cards{gap:14px}.card{padding:12px 12px 18px;border-radius:18px}h3{font-size:18px}.card p{font-size:15px}}
+@media(min-width:641px) and (max-width:1080px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));max-width:600px;gap:18px}.card{padding:12px 12px 18px;border-radius:18px}h3{font-size:18px}.card p{font-size:15px}}
 @media(max-width:350px){.me{font-size:15px}header a:not(.blob):not(.me){padding:0 6px;font-size:14px}.blob{padding:0 13px;font-size:15px}.pills a{padding:0 16px;font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 '''
@@ -155,8 +155,8 @@ def bits(n):
 html=f'''<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portofolio Muh. Fikry Haykhal</title>
-<meta name="claude:search" content="Landing page portofolio pembuat game bergaya kemah malam: latar hitam, warna neon, tulisan Portofolio berbentuk potongan kertas dan pipa mengilap, serta kucing di sekitar api unggun. Pengunjung bisa membuka akun sosial media dan tiga game. Nama lain: personal website, game portfolio.">
-<meta name="description" content="Portofolio Muh. Fikry Haykhal: tiga game dan semua sosial media.">
+<meta name="claude:search" content="Landing page portofolio pembuat game bergaya kemah malam: latar hitam, warna neon, tulisan Portofolio berbentuk potongan kertas dan pipa mengilap, serta kucing di sekitar api unggun. Pengunjung bisa membuka akun sosial media dan empat game. Nama lain: personal website, game portfolio.">
+<meta name="description" content="Portofolio Muh. Fikry Haykhal: empat game dan semua sosial media.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
@@ -181,7 +181,9 @@ html=f'''<!DOCTYPE html>
 <!-- ===== KARTU GAME: TaroCat ===== -->
 {card('p',u_taro,'taro','TaroCat','Main di browser')}
 <!-- ===== KARTU GAME: Kael ===== -->
-{card('y',u_kael,'kael','Kael the Gladiator','Lihat di GitHub')}</div>{a.corner_l()}{a.corner_r()}</section>
+{card('y',u_kael,'kael','Kael the Gladiator','Lihat di GitHub')}
+<!-- ===== KARTU GAME: DebugCase ===== -->
+{card('g',u_debug,'debugcase','DebugCase','Main di browser')}</div>{a.corner_l()}{a.corner_r()}</section>
 </main>
 <!-- ===== KAKI HALAMAN ===== -->
 <footer>Muh. Fikry Haykhal, 2026</footer>

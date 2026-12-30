@@ -7,7 +7,7 @@ Panduan untuk membuka, mengubah, dan memasang halaman portofolio ini.
 | Nama | Isinya |
 |---|---|
 | `index.html` | Halaman portofolionya. Hampir semua perubahan dilakukan di sini. |
-| `logo/` | Logo tiga game: `asep.png`, `taro.png`, `kael.jpg`. |
+| `logo/` | Logo empat game: `asep.png`, `taro.png`, `kael.jpg`, `debugcase.png`. |
 | `sumber/` | Kode Python yang menghasilkan `index.html`. Hanya perlu untuk mengubah gambar kucing dan tulisan besar. |
 | `arsip/` | Enam versi lama. Tidak dipakai halaman, jadi boleh dihapus. |
 
@@ -35,7 +35,7 @@ Setiap bagian punya penanda yang bisa dicari:
 | `KARTU AKUN 4` | Instagram @hmtistore22 |
 | `KARTU AKUN 5` | GitHub mufihal |
 | `JUDUL GAME` | Judul "Game saya" |
-| `KARTU GAME` | Kartu Asep, TaroCat, dan Kael |
+| `KARTU GAME` | Kartu Asep, TaroCat, Kael, dan DebugCase |
 | `KAKI HALAMAN` | Nama dan tahun di paling bawah |
 
 ## Mengubah nama, kalimat, atau tahun
@@ -83,13 +83,13 @@ Usahakan minimal enam gambar per kartu supaya barisnya cukup panjang untuk berge
 
 **Mengganti logo:** simpan gambar baru di folder `logo` dengan nama yang sama. Gambar persegi paling cocok.
 
-**Menambah game:** salin contoh ini, tempel tepat setelah `</a>` milik kartu Kael, lalu ubah alamat, logo, nama, dan keterangannya:
+**Menambah game:** salin contoh ini, tempel tepat setelah `</a>` milik kartu DebugCase, lalu ubah alamat, logo, nama, dan keterangannya:
 
 ```html
 <a class="card" target="_blank" rel="noopener" href="ALAMAT-GAME"><span class="pic v"><img src="logo/nama-file.png" alt="Logo Nama Game"></span><h3>Nama Game</h3><p>Main di browser</p></a>
 ```
 
-Di layar lebar satu baris memuat tiga kartu, dan kartu keempat turun ke baris berikutnya.
+Di layar lebar satu baris memuat empat kartu, dan kartu kelima turun ke baris berikutnya. Di tablet satu baris memuat dua kartu.
 
 **Menghapus game:** hapus kartunya, dari `<a class="card"` sampai `</a>`.
 
