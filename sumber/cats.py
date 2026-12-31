@@ -135,7 +135,8 @@ def b_taro(): return bust('taro',witch,'tongue',g(0,-80,card(),0,1.1),g(0,-6,bal
 def b_kael(): return bust('kael',helm,'grin',sword,g(0,-46,shield),CR,.24,'Kucing Kael memegang pedang dan perisai',6)
 def b_asep(): return bust('asep',headband(),'smug',g(0,-16,mug(RD)),papers,LM,.56,'Kucing Asep memegang kopi dan tumpukan skripsi')
 def ava(k,bg,**o):
-    u=uid();return f'<svg viewBox="-150 -160 300 300" class="ava" aria-hidden="true"><clipPath id="{u}"><circle cx="0" cy="-10" r="138"/></clipPath><g clip-path="url(#{u})"><circle cx="0" cy="-10" r="138" fill="{bg}"/>{g(0,34,cat(FUR[k],**o),0,1.04)}</g><circle cx="0" cy="-10" r="138" fill="none" class="o" style="stroke-width:7"/></svg>'
+    from astro import kepala,CM
+    o.pop('hat','');u=uid();return f'<svg viewBox="-150 -160 300 300" class="ava" aria-hidden="true"><clipPath id="{u}"><circle cx="0" cy="-10" r="138"/></clipPath><g clip-path="url(#{u})"><circle cx="0" cy="-10" r="138" fill="{bg}"/>{g(0,-10,kepala(FUR[k],antena=0,aksen='#ffd512',**o),0,.76)}</g><circle cx="0" cy="-10" r="138" fill="none" class="o" style="stroke-width:7"/></svg>'
 def planet():
     f=FUR['putih'];s=p('M-10 420Q60 250 330 236Q600 250 690 420Z','#d9d2ee')+p('M70 330q22-16 44-4M470 300q30-10 52 8M210 380q30-14 60 0M560 372q20-8 36 4')
     s+=flimb('M420 250Q520 262 520 190Q516 160 540 150',34,f)
